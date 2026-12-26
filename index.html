@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sneha Shinde — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sneha Shinde, Computer Science Engineering student and creator of Rescue AI – Smart Healthcare System."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Header -->
+    <header class="site-header">
+      <h1 class="site-title">Portfolio</h1>
+      <div class="theme-switcher" role="group" aria-label="Color theme">
+        <button
+          type="button"
+          class="theme-dot is-active"
+          data-theme-choice="midnight"
+          title="Midnight Navy theme"
+          aria-label="Midnight Navy theme"
+          aria-pressed="true"
+        ></button>
+        <button
+          type="button"
+          class="theme-dot"
+          data-theme-choice="plum"
+          title="Royal Plum theme"
+          aria-label="Royal Plum theme"
+          aria-pressed="false"
+        ></button>
+        <button
+          type="button"
+          class="theme-dot"
+          data-theme-choice="teal"
+          title="Ocean Teal theme"
+          aria-label="Ocean Teal theme"
+          aria-pressed="false"
+        ></button>
+      </div>
+    </header>
+
+    <hr class="header-rule" />
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-name">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I’m</p>
+          <h2 id="hero-name" class="hero-name">Sneha Shinde</h2>
+          <p class="hero-role">Computer Science Engineering Student</p>
+          <p class="hero-bio">
+            Computer Science Engineering student at Maratha Mandal Engineering
+            College. Diploma graduate after 10th, passionate about building
+            smart, easy-to-use healthcare and software solutions.
+          </p>
+          <p class="hero-location">Belagavi, Karnataka</p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="open-resume-btn">
+              View resume
+            </button>
+            <button type="button" class="btn btn-outline" data-print-resume>
+              Download PDF
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="photo-outer-frame">
+            <div class="photo-inner-frame">
+              <img
+                src="assets/sneha.jpg"
+                alt="Portrait of Sneha Shinde"
+                class="hero-photo"
+                width="300"
+                height="385"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats-grid" aria-label="Highlights">
+        <article class="stat-card">
+          <p class="stat-value">Diploma</p>
+          <p class="stat-label">After 10th (SSLC)</p>
+        </article>
+
+        <a href="#featured-project" class="stat-card stat-card-link">
+          <p class="stat-value">01</p>
+          <p class="stat-label">Featured project</p>
+        </a>
+
+        <article class="stat-card">
+          <p class="stat-value">02</p>
+          <p class="stat-label">Languages spoken</p>
+        </article>
+      </section>
+
+      <!-- Featured Project -->
+      <section
+        id="featured-project"
+        class="project-card"
+        aria-labelledby="project-heading"
+      >
+        <p class="section-eyebrow">Featured Project</p>
+        <h3 id="project-heading" class="project-title">
+          Rescue AI – Smart Healthcare System
+        </h3>
+        <p class="project-description">
+          An intelligent healthcare assistance system designed to support faster
+          emergency response, smart patient guidance, and accessible care using
+          modern AI-driven workflows.
+        </p>
+        <ul class="tag-list" aria-label="Project focus areas">
+          <li>Smart Healthcare</li>
+          <li>AI Assistance</li>
+          <li>Emergency Support</li>
+        </ul>
+      </section>
+
+      <!-- Contact Card -->
+      <section class="contact-card" aria-labelledby="contact-heading">
+        <h3 id="contact-heading" class="contact-title">Let’s work together</h3>
+        <p class="contact-subtitle">
+          Open to learning opportunities and software projects.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:snehashinde8147@gmail.com">snehashinde8147@gmail.com</a>
+          <a href="tel:+918147151344">+91 81471 51344</a>
+        </div>
+
+        <p class="contact-meta">Belagavi, Karnataka</p>
+        <p class="contact-meta">English, Hindi</p>
+
+        <p class="contact-tagline">Code. Learn. Build.</p>
+      </section>
+    </main>
+  </div>
+
+  <!-- Resume Modal / Printable Resume -->
+  <div
+    class="resume-modal"
+    id="resume-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resume-name"
+    hidden
+  >
+    <div class="resume-backdrop" data-close-resume></div>
+    <div class="resume-sheet-wrap">
+      <div class="resume-toolbar no-print">
+        <button type="button" class="resume-btn resume-btn-dark" data-print-resume>
+          Download PDF
+        </button>
+        <button type="button" class="resume-btn resume-btn-light" data-close-resume>
+          Close
+        </button>
+      </div>
+
+      <article class="resume-paper" id="printable-resume">
+        <header class="resume-header">
+          <h2 id="resume-name" class="resume-name">Sneha Shinde</h2>
+          <p class="resume-role">Computer Science Engineering Student</p>
+        </header>
+
+        <div class="resume-layout">
+          <aside class="resume-sidebar">
+            <section class="resume-block">
+              <h3>Contact</h3>
+              <div class="resume-item">
+                <span class="resume-field-label">Phone</span>
+                <p>+91 81471 51344</p>
+              </div>
+              <div class="resume-item">
+                <span class="resume-field-label">Email</span>
+                <p>snehashinde8147@gmail.com</p>
+              </div>
+              <div class="resume-item">
+                <span class="resume-field-label">Address</span>
+                <p>Belagavi, India</p>
+              </div>
+            </section>
+
+            <section class="resume-block">
+              <h3>Technical skills</h3>
+              <ul class="resume-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Git</li>
+                <li>Responsive design</li>
+              </ul>
+            </section>
+
+            <section class="resume-block">
+              <h3>Hobbies</h3>
+              <ul class="resume-list">
+                <li>Reading books</li>
+                <li>Sports</li>
+              </ul>
+            </section>
+
+            <section class="resume-block">
+              <h3>Languages</h3>
+              <ul class="resume-list">
+                <li>English</li>
+                <li>Hindi</li>
+              </ul>
+            </section>
+          </aside>
+
+          <div class="resume-main">
+            <section class="resume-block">
+              <h3>Career objective</h3>
+              <p>
+                Motivated Computer Science Engineering student looking for an
+                opportunity to apply my technical skills and grow with an
+                organisation.
+              </p>
+            </section>
+
+            <section class="resume-block">
+              <h3>Education</h3>
+              <div class="resume-edu-item">
+                <h4>B.E. in Computer Science</h4>
+                <p>Maratha Mandal Engineering College, Belagavi</p>
+              </div>
+              <div class="resume-edu-item">
+                <h4>Diploma</h4>
+                <p>Completed after 10th (SSLC)</p>
+              </div>
+              <div class="resume-edu-item">
+                <h4>SSLC (10th)</h4>
+                <p>Little Scholars Academy</p>
+              </div>
+            </section>
+
+            <section class="resume-block">
+              <h3>Projects</h3>
+              <div class="resume-edu-item">
+                <h4>Rescue AI – Smart Healthcare System</h4>
+                <p>
+                  Smart healthcare assistance platform built to support quick
+                  emergency response and AI-powered patient guidance.
+                </p>
+              </div>
+            </section>
+
+            <section class="resume-block">
+              <h3>Experience</h3>
+              <h4>Fresher</h4>
+            </section>
+
+            <section class="resume-block">
+              <h3>Personal skills</h3>
+              <ol class="resume-ordered-list">
+                <li>Strong problem solving</li>
+                <li>Coding challenges</li>
+              </ol>
+            </section>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
